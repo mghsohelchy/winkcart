@@ -1,0 +1,43 @@
+:root{
+  --card-radius: 12px;
+}
+
+/* filters row */
+.products-page .filters-wrap .btn{ border-radius: 999px; }
+
+/* responsive grid like “flash sale” */
+.product-grid{
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 14px;
+}
+@media (max-width:1200px){ .product-grid{ grid-template-columns: repeat(5,1fr);} }
+@media (max-width:992px){  .product-grid{ grid-template-columns: repeat(4,1fr);} }
+@media (max-width:768px){  .product-grid{ grid-template-columns: repeat(3,1fr);} }
+@media (max-width:576px){  .product-grid{ grid-template-columns: repeat(2,1fr);} }
+
+.product-card{
+  display:block;
+  background:#fff;
+  border:1px solid #eef2f6;
+  border-radius:var(--card-radius);
+  overflow:hidden;
+  color:inherit;
+  text-decoration:none;
+  transition: box-shadow .2s ease, transform .06s ease;
+}
+.product-card:hover{ box-shadow:0 10px 30px rgba(15,23,42,.06); transform: translateY(-1px); }
+
+.pc-thumb{ background:#f8fafc; aspect-ratio:1/1; display:grid; place-items:center; }
+.pc-thumb img{ max-width:100%; max-height:100%; object-fit:cover; }
+.pc-body{ padding:10px; }
+.pc-title{ font-size:13.5px; line-height:1.35; height:38px; overflow:hidden; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; }
+
+.pc-rating{ color:#f59e0b; font-size:12px; margin-top:6px; }
+.pc-rating .fa{ margin-right:2px; }
+.pc-rating .count{ color:#9ca3af; margin-left:2px; }
+
+.pc-price{ display:flex; align-items:center; gap:8px; margin-top:6px; }
+.pc-price .price{ color:#111827; font-weight:700; }
+.pc-price .old{ color:#9ca3af; text-decoration:line-through; font-size:12px; }
+.pc-price .off{ color:#ef4444; font-size:12px; font-weight:700; }

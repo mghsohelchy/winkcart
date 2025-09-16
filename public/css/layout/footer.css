@@ -1,0 +1,6 @@
+.site-footer { background: #f8f9fb; border-top: 1px solid #e9ecef; }
+.site-footer .footer-brand { font-weight: 700; font-size: 20px; }
+.site-footer .footer-brand span { color: #33cabb; }
+.site-footer h6 { font-weight: 700; letter-spacing: .04em; font-size: .85rem; margin-bottom: .8rem; }
+.site-footer a { color: #666; text-decoration: none; }
+.site-footer a:hover { color: #33cabb; text-decoration: none; }

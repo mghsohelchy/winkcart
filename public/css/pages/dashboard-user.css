@@ -1,0 +1,26 @@
+.user-dashboard h2 {
+  font-weight: 700;
+}
+
+.dash-card {
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0,0,0,.05);
+}
+
+.dash-card .card-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #6b7280;
+}
+
+.dash-value {
+  font-size: 26px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.table thead th {
+  background: #f8fafc;
+  font-size: 14px;
+  font-weight: 600;
+}

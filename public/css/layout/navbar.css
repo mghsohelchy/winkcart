@@ -1,0 +1,66 @@
+/* Base */
+body { font-family: 'Varela Round', sans-serif; }
+.form-control { box-shadow: none; font-weight: normal; font-size: 13px; }
+
+/* Navbar */
+.navbar {
+  background: #fff;
+  padding-left: 16px; padding-right: 16px;
+  border-bottom: 1px solid #e9edf1; border-radius: 0;
+}
+.navbar-elevated { box-shadow: 0 6px 24px rgba(15,23,42,.06); }
+
+.navbar .navbar-brand { padding-left: 0; font-size: 22px; padding-right: 50px; font-weight: 700; }
+.navbar .navbar-brand b { color: #33cabb; }
+.navbar a { color: #4b5563; font-size: 15px; }
+.navbar .nav-link { position: relative; padding: 8px 14px; }
+.navbar .nav-link:hover { color: #111827; }
+
+/* Active underline */
+.navbar .nav-link.active::after {
+  content: '';
+  position: absolute; left: 12px; right: 12px; bottom: -8px;
+  height: 2px; background: #33cabb; border-radius: 2px;
+}
+
+/* Dropdown */
+.navbar .dropdown-menu {
+  color: #555; font-weight: normal; border-radius: 8px;
+  border-color: #e5e7eb; box-shadow: 0 10px 30px rgba(0,0,0,.08);
+}
+.navbar .dropdown-item { font-size: 14px; }
+.navbar .dropdown-item:hover { background: #f3f4f6; }
+
+/* Search box */
+.search-box { position: relative; }
+.search-box input {
+  padding-right: 38px; border-color: #dfe3e8; border-radius: 8px !important; box-shadow: none;
+}
+.search-box .input-group-text {
+  min-width: 35px; border: none; background: transparent; position: absolute;
+  right: 0; z-index: 9; padding: 7px; height: 100%;
+}
+.search-box i { color: #9aa3b2; font-size: 19px; }
+
+/* Cart */
+.cart-link { position: relative; display: inline-flex; align-items: center; gap: 6px; }
+.cart-link .fa-shopping-cart { font-size: 16px; }
+.cart-badge {
+  display: inline-block; min-width: 18px; height: 18px; line-height: 18px; text-align: center;
+  font-size: 11px; color: #fff; background: #ef4444; border-radius: 999px;
+  margin-left: 4px; padding: 0 5px;
+}
+
+/* Sign up button */
+.navbar .sign-up-btn { min-width: 110px; max-height: 36px; border-radius: 10px; }
+.navbar .btn-primary { background: #33cabb; border: none; }
+.navbar .btn-primary:hover { background: #2fb7a8; }
+
+/* Responsive search width */
+@media (min-width: 1200px){
+  .form-inline .input-group { width: 340px; margin-left: 30px; }
+}
+@media (max-width: 992px){
+  .navbar .form-inline { display: block; margin: 10px 0; }
+  .navbar .input-group { width: 100%; }
+}

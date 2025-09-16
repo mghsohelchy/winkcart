@@ -1,0 +1,25 @@
+.checkout-page h2 {
+  font-weight: 700;
+}
+
+.checkout-form label {
+  font-weight: 500;
+}
+
+.checkout-form .btn {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.order-summary {
+  background: #f9fafb;
+}
+
+.order-summary h5 {
+  font-weight: 600;
+}
+
+.order-summary .list-group-item {
+  font-size: 14px;
+  padding: 8px 12px;
+}

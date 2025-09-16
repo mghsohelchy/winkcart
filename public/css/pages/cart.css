@@ -1,0 +1,32 @@
+.cart-page h2{
+  font-weight:700;
+}
+
+.cart-table th{
+  background:#f8f9fa;
+  font-size:14px;
+  text-transform:uppercase;
+  letter-spacing:.03em;
+}
+
+.cart-table td{
+  vertical-align:middle;
+}
+
+.cart-thumb{
+  width:50px;
+  height:50px;
+  object-fit:cover;
+  border-radius:6px;
+}
+
+.qty-input{
+  width:70px;
+  text-align:center;
+}
+
+.btn-outline-danger{
+  padding:2px 8px;
+  font-size:16px;
+  line-height:1;
+}
